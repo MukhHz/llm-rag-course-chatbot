@@ -1,0 +1,39 @@
+# Credentials and secrets — never commit these
+huggingface_token
+*.env
+.env*
+*_token
+*_secret
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Model artifacts and training outputs (too large for git)
+results/
+logs/
+wandb/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# Streamlit auto-generated
+app.py
+.streamlit/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Course data (download via wget per README)
+transcripts/
+transcripts.zip
